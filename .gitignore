@@ -1,0 +1,56 @@
+# =========================
+# Python
+# =========================
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+
+# Environment Variables
+backend/.env
+
+# Alembic
+backend/app/db/migrations/versions/*.pyc
+
+# Logs
+*.log
+
+# =========================
+# Node / React Native
+# =========================
+mobile/node_modules/
+mobile/.expo/
+mobile/.expo-shared/
+mobile/dist/
+
+# Metro
+mobile/.metro-health-check*
+
+# Expo
+mobile/web-build/
+
+# React Native
+mobile/android/app/build/
+mobile/ios/build/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Docker
+# =========================
+postgres_data/
+
+# =========================
+# Misc
+# =========================
+coverage/
