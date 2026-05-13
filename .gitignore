@@ -1,56 +1,52 @@
 # =========================
-# Python
+# Python & Environment
 # =========================
-backend/venv/
-backend/__pycache__/
-backend/*.pyc
-backend/.pytest_cache/
+# Ignore all venv folders anywhere in the project
+**/venv/
+.venv/
+
+# Ignore all __pycache__ folders and compiled files
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
 
 # Environment Variables
-backend/.env
-
-# Alembic
-backend/app/db/migrations/versions/*.pyc
-
-# Logs
-*.log
+**/.env
 
 # =========================
-# Node / React Native
+# AI & ML Specific (CRITICAL)
+# =========================
+# Ignore the 5GB GGUF model and old pkl models
+**/app/ml/models/*.gguf
+**/app/ml/models/*.pkl
+*.gguf
+
+# =========================
+# OCR & Uploads (Privacy & Cleanup)
+# =========================
+# Ignore temporary upload directories and test images
+**/temp/
+**/temp_uploads/
+**/app/test_data/
+*.jpg
+*.jpeg
+*.png
+
+# =========================
+# Node / React Native (Mobile)
 # =========================
 mobile/node_modules/
 mobile/.expo/
-mobile/.expo-shared/
 mobile/dist/
-
-# Metro
-mobile/.metro-health-check*
-
-# Expo
-mobile/web-build/
-
-# React Native
 mobile/android/app/build/
 mobile/ios/build/
 
 # =========================
-# OS Files
+# OS / IDE / Logs
 # =========================
 .DS_Store
 Thumbs.db
-
-# =========================
-# IDE
-# =========================
 .vscode/
 .idea/
-
-# =========================
-# Docker
-# =========================
-postgres_data/
-
-# =========================
-# Misc
-# =========================
-coverage/
+*.log

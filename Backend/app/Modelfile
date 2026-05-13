@@ -1,0 +1,13 @@
+# 1. Point to your downloaded GGUF file
+FROM ./ml/models/llama-3-8b.Q4_K_M.gguf
+
+# 2. Set the exact template used during fine-tuning
+TEMPLATE """### Instruction:
+{{ .Prompt }}
+
+### Response (JSON):
+"""
+
+# 3. Set parameters for better extraction
+PARAMETER stop "<|end_of_text|>"
+PARAMETER temperature 0.1
